@@ -28,10 +28,11 @@ This collection is inspired by [awesome-single-cell](https://github.com/seandavi
 ## Software packages
 
 ### General glycan analysis & processing
-- [Glycowork](https://github.com/BojarLab/glycowork) - [python] - Glycowork is a Python package specifically designed to simplify glycan sequence processing and analysis. Current version 1.7.0 with ~50,500 unique glycan sequences. **Recommended**
+- [GlycoGen](https://github.com/rlacombe/GlycoGen) - [python] - GlycoGen is a 50M-parameter encoder-decoder model that predicts full IUPAC-condensed glycan structures directly from tandem mass spectra (MS/MS). **Recommended**
 - [Glycoverse](https://github.com/glycoverse) - [R] - Glycoverse is a comprehensive modular R ecosystem for glycomics and glycoproteomics data analysis. Includes glyrepr, glyparse (CRAN), glyread, glyclean, glystats, glymotif, glydet, and glyenzy. **Recommended**
 
-### Glycan structure prediction from mass spectrometry
+### Glycan structure prediction
+- [GlycoGen](https://github.com/rlacombe/GlycoGen) - [python] - GlycoGen is a 50M-parameter encoder-decoder model that predicts full IUPAC-condensed glycan structures directly from tandem mass spectra (MS/MS). **Recommended**
 - [CandyCrunch](https://github.com/BojarLab/CandyCrunch) - [python] - Deep learning package for predicting glycan structure from LC-MS/MS data. Trained on 500,000 annotated spectra with 90.3% top-1 accuracy. Includes inference pipeline and spectrum processing tools. **Recommended**
 - [GlycoGenius](https://github.com/glycogenius/glycogenius) - [python/GUI] - Automated high-throughput glycan composition identification tool with search space building, scoring, quantification, and fragment annotation for N/O-glycans and glycosaminoglycans.
 - [pGlyco3](https://www.nature.com/articles/s41592-024-02464-7) - [software] - Glycan-first intact N/O-glycopeptide search engine, 5-40x faster than competitors. Paired with pGlycoQuant for deep residual network-based quantitation.
